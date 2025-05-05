@@ -75,20 +75,20 @@
 2.	Select any of the microservices api, For example: [LegalEntity API](https://dwsfties-uat.epa.gov/swagger/legalentity?operationsSorter=alpha)
 
 
-3.	Click on Authorize
+3.	Click on **Authorize**
 ![image](https://github.com/user-attachments/assets/22f034e5-2554-495a-9e07-67379823ba93)
 
  
-4.	Paste your AccessToken in the bearerAuth value and click on Authorize and close the dialog box
+4.	Paste your AccessToken in the bearerAuth value and click on **Authorize** and close the dialog box
 
 ![image](https://github.com/user-attachments/assets/928eb1a2-31ed-41db-ad44-4e7a32b67c13)
 
  
-5.	Click on the very first GET /legalentity/address  In the expanded section click on Try it Out at the top right hand corner
+5.	Click on the very first GET /legalentity/address --> In the expanded section click on **Try it Out** at the top right hand corner
 ![image](https://github.com/user-attachments/assets/d72618af-f618-437b-8b96-6b8181ef4644)
 
  
-6.	Scroll down and click on execute
+6.	Scroll down and click on **Execute**
 
 
 7.	After execution, you should see the response as below
