@@ -2,21 +2,28 @@ Pre-requisite: Need valid CDX Test account provisioned for access to program ser
 Swagger Links: https://dwsfties-uat.epa.gov/swagger
 
 ## How to get Access Token
-1.	Login into your DW-SFTIES account
-2.	Click on **My Profile**
+1.	Login into your **DW-SFTIES** account
+
+
+2.	Click on your name/organization section at the top right hand corner
+
+
+3.	Click on **My Profile**
  
 
 ![image](https://github.com/user-attachments/assets/37eaee5e-dd31-4d97-8969-33d806330830)
 
-3.	Click on **API TOKENS**
-4.	Click on **Copy Access Token** button 
+4.	Click on **API TOKENS**
+
+
+5.	Click on **Copy Access Token** button 
     * This will copy the access token in your clipboard
 
 
 ***
 
 ## How to Interact with the PostgRest API Swagger
-1.	Make sure that you have copied your Access Token as outlined in “How to get Access Token” above
+1.	Make sure that you have copied your Access Token as outlined in [How to get Access Token](#how-to-get-access-token) section 
 2.	Navigate to [PostgREST API](https://dwsfties-uat.epa.gov/swagger/postgrest?operationsSorter=alpha) page  
 3.	Click on Authorize 
 ![image](https://github.com/user-attachments/assets/667f9dc4-0032-4309-b3c3-61fed9ee9611)
@@ -60,7 +67,7 @@ Swagger Links: https://dwsfties-uat.epa.gov/swagger
 *** 
 
 # How to Interact with the Microservices API Swagger
-1.	Make sure that you have copied your access token as mentioned above in “How to get Access Token” section
+1.	Make sure that you have copied your access token as mentioned above in [How to get Access Token](#how-to-get-access-token) section
 2.	Select any of the microservices api, For example: [LegalEntity API](https://dwsfties-uat.epa.gov/swagger/legalentity?operationsSorter=alpha)
 3.	Click on Authorize
 ![image](https://github.com/user-attachments/assets/22f034e5-2554-495a-9e07-67379823ba93)
