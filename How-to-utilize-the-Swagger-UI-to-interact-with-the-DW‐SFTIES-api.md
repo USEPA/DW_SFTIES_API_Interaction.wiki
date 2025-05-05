@@ -1,5 +1,7 @@
-Pre-requisite: Need valid CDX Test account provisioned for access to program service: DW-SFTIES 
-Swagger Links: https://dwsfties-uat.epa.gov/swagger
+> [!NOTE]
+> Pre-requisite: Need valid CDX Test account provisioned for access to program service
+
+> [DW-SFTIES Swagger](https://dwsfties-uat.epa.gov/swagger)
 
 ## How to get Access Token
 1.	Login into your **DW-SFTIES** account
