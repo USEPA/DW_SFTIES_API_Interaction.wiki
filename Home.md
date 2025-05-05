@@ -1,5 +1,5 @@
 ## What is DW-SFTIES?
-DW-SFTIES (Drinking Water State-Tribal-Federal Information Exchange System) is the replacement for Safe Drinking Water Information System (SDWIS) suite of applications, an EPA-developed program management and reporting system for primacy agencies.
+DW-SFTIES (Drinking Water State-Tribal-Federal Information Exchange System) is the replacement for Safe Drinking Water Information System (SDWIS) State suite of applications, an EPA-developed program management and reporting system for primacy agencies.
 
 
 ***
