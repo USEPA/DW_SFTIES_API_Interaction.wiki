@@ -78,6 +78,7 @@ Swagger Links: https://dwsfties-uat.epa.gov/swagger
 
  
 4.	Paste your AccessToken in the bearerAuth value and click on Authorize and close the dialog box
+
 ![image](https://github.com/user-attachments/assets/928eb1a2-31ed-41db-ad44-4e7a32b67c13)
 
  
