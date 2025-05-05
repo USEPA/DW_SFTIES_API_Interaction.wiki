@@ -66,9 +66,13 @@ Swagger Links: https://dwsfties-uat.epa.gov/swagger
 
 *** 
 
-# How to Interact with the Microservices API Swagger
+## How to Interact with the Microservices API Swagger
 1.	Make sure that you have copied your access token as mentioned above in [How to get Access Token](#how-to-get-access-token) section
+
+
 2.	Select any of the microservices api, For example: [LegalEntity API](https://dwsfties-uat.epa.gov/swagger/legalentity?operationsSorter=alpha)
+
+
 3.	Click on Authorize
 ![image](https://github.com/user-attachments/assets/22f034e5-2554-495a-9e07-67379823ba93)
 
@@ -82,6 +86,8 @@ Swagger Links: https://dwsfties-uat.epa.gov/swagger
 
  
 6.	Scroll down and click on execute
+
+
 7.	After execution, you should see the response as below
 ![image](https://github.com/user-attachments/assets/a21902a7-a7bd-4341-84a0-863dd1f6f923)
 ![image](https://github.com/user-attachments/assets/00fb5581-ca4a-47f7-a70d-594cc7819065)
