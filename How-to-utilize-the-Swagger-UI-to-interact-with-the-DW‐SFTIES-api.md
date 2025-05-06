@@ -12,7 +12,6 @@
 
 3.	Click on **My Profile**
  
-
 ![image](https://github.com/user-attachments/assets/37eaee5e-dd31-4d97-8969-33d806330830)
 
 4.	Click on **API TOKENS**
@@ -52,6 +51,7 @@
 
  
 8.	Click on Try it out
+
 ![image](https://github.com/user-attachments/assets/7531e78d-dea6-4936-ac2c-f344c649c53a)
 
   
