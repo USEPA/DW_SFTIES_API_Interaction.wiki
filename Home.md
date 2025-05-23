@@ -18,4 +18,4 @@ You can find all the relevant information about DW-SFTIES like the Concept of Op
 ***
 
 ## Contact Us
-For questions or feedback about the content in the "DW-SFTIES API Interaction" Github repository, please utilize the Request Support feature of the [SDWIS DW-SFTIES Homepage](https://usepa.servicenowservices.com/sdwisprogram?id=sdwis_modernization_homepage)
+For questions or feedback about the content in the "DW-SFTIES API Interaction" Github repository, please utilize the Request Support feature of the [DW-SFTIES Homepage](https://usepa.servicenowservices.com/sdwisprogram?id=sdwis_modernization_homepage)
