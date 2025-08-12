@@ -95,6 +95,46 @@
 ![Get Request result](https://github.com/user-attachments/assets/a21902a7-a7bd-4341-84a0-863dd1f6f923)
 ![Get Request result](https://github.com/user-attachments/assets/00fb5581-ca4a-47f7-a70d-594cc7819065)
 
+---
+# Additional Examples utilizing the Request parameters and Path variable
+
+## An example of querying a single entity using microservices
+If you already know the WaterSystemID of a particular water system then you can provide that information and get details for that particular Water System.
+
+Suppose you put in OR4194161 in the waterSystemId field of the Swagger page for the end point **[GET](#)** /inventory/water-system/{waterSystemId} 
+
+<img width="1135" height="288" alt="image" src="https://github.com/user-attachments/assets/ae093c73-7904-4309-9c8e-90ca575e1a86" />
+
+The Request URL is: `https://inventory.dwsfties-uat-api.epa.gov/inventory/water-system/OR4194161`
+
+Response is shown below:
+<img width="1106" height="390" alt="image" src="https://github.com/user-attachments/assets/17d8ab4e-45f5-40d4-b6df-9c2225cc35b3" />
+
+## An example of filtering by Date using the PostgREST API
+In the POSTGREST SWAGGER, navigate to the `ref_viol_status` endpoint and enter `gt.2020.01-01` in the `update_dt` field and click on execute
+<img width="1127" height="947" alt="image" src="https://github.com/user-attachments/assets/5626c742-22aa-4a96-b453-b956cde061cf" />
+
+The request URL for this case is: `https://dwsfties-uat-api.epa.gov:443/api/db/ref_viol_status?update_dt=gt.2020-01-01` 
+
+<img width="1121" height="519" alt="image" src="https://github.com/user-attachments/assets/8d65f9c1-f743-4345-a3eb-0eb80d0104d4" />
+
+## Add additional filtering to an API call 
+In the API call there are options to give more general information to customize the API call. This includes but is not limited to Page Number, Page Size, Sort Columns and Sort Orders.You can utilize the Swwagger page to include these additional options. Example of a request URL:
+`https://legalentity.dwsfties-uat-api.epa.gov/legalentity/individual?pageNumber=0&pageSize=20&sortColumns=firstName%2ClastName%2CjobTitle&sortOrders=ASC%2CASC%2CASC`
+
+### Paging
+Paging is used to divide the large sets of data into small, more manageable chunks called pages.  This technique is used to improve performance, reduce bandwidth usage and prevent timeouts. <br /><br />
+You can change the page number and the page size in the URL call using: <br />
+pageNumber: this changes the amount of entries in the response. 
+
+### Sorting
+sortColumns: this is the columns you would like to sort by, in order. <br/>
+sortOrders: this is the order (ASC or DESC) for each type of call. 
+
+
+
+
+
 
 
 
