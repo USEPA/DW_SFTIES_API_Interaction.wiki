@@ -34,7 +34,7 @@
 ![JWT section](https://github.com/user-attachments/assets/562f6daa-9a48-41d1-99e7-2df7ca8ab028)
 
  
-5.	In the Accept-Profile (apiKey) enter your primacy agency in the format “dwp_<agencyName” and click Authorize. Click on close
+5.	In the Accept-Profile (apiKey) enter your primacy agency in the format “dwp_<agencyName>” and click Authorize. Click on close
     * If your primacy agency is x1, then dwp_x1(all lower case)
     * If your primacy agency is Oregon OR, then dwp_or
 ![Accept profile section](https://github.com/user-attachments/assets/e355444c-7ff0-4e22-a73a-fb5989143148)
